@@ -1,19 +1,6 @@
 {
-  "miseAJour": "2026-11-17",
+  "miseAJour": "2026-11-23",
   "fiches": [
-    {
-      "type": "salon",
-      "date": "16.11.2026",
-      "dateFin": "19.11.2026",
-      "source": "Elan Expo",
-      "titre": "Electricity Algeria Expo 2026 : le salon de l'électricité et des postes électriques revient à Alger",
-      "resume": "12e édition au Palais des expositions de la SAFEX : production, réseaux et postes, automatismes, électronique de puissance et supervision, avec 15 conférences.",
-      "lien": "https://elanexpo.net/electricityalgeria",
-      "titre_en": "Electricity Algeria Expo 2026: the electricity and substation fair returns to Algiers",
-      "resume_en": "12th edition at the SAFEX exhibition centre: generation, grids and substations, automation, power electronics and supervision, with 15 conferences.",
-      "titre_ar": "معرض Electricity Algeria Expo 2026: صالون الكهرباء والمحطات الكهربائية يعود إلى الجزائر العاصمة",
-      "resume_ar": "الطبعة الثانية عشرة بقصر المعارض SAFEX: الإنتاج، الشبكات والمحطات، الأتمتة، إلكترونيات القدرة والإشراف، مع 15 محاضرة."
-    },
     {
       "type": "salon",
       "date": "23.11.2026",
@@ -68,6 +55,42 @@
     },
     {
       "type": "article",
+      "date": "21.11.2026",
+      "source": "Algérie Brèves News",
+      "titre": "Électricité : Mourad Adjal propose l'appui de Sonelgaz pour réhabiliter le réseau soudanais",
+      "resume": "Le ministre a reçu une délégation conduite par le DG de la SEHC ; Sonelgaz et la SEHC préparent une feuille de route d'urgence (réparations, maintenance, formation).",
+      "lien": "https://algeriebrevesnews.dz/electricite-alger-prete-a-aider-khartoum-a-rehabiliter-ses-infrastructures/",
+      "titre_en": "Electricity: Mourad Adjal offers Sonelgaz support to rehabilitate Sudan's power grid",
+      "resume_en": "The minister received a delegation led by the head of SEHC; Sonelgaz and SEHC are preparing an emergency roadmap (repairs, maintenance, training).",
+      "titre_ar": "الكهرباء: مراد عجال يعرض دعم سونلغاز لإعادة تأهيل الشبكة الكهربائية السودانية",
+      "resume_ar": "استقبل الوزير وفداً سودانياً يقوده المدير العام لشركة الكهرباء السودانية، وتُعدّ سونلغاز والشركة السودانية خارطة طريق استعجالية للإصلاح والصيانة والتكوين."
+    },
+    {
+      "type": "article",
+      "date": "19.11.2026",
+      "source": "Observ'Algérie",
+      "titre": "Sonelgaz International signe trois contrats en Côte d'Ivoire en présence de Mourad Adjal",
+      "resume": "Centrale mobile de 40 MW à San Pedro raccordée à un poste 225 kV, fourniture de postes mobiles, transformateurs et équipements HT/MT, et assistance sur les câbles souterrains.",
+      "lien": "https://observalgerie.com/2026/11/19/economie/sonelgaz-signe-trois-gros-contrats-en-afrique",
+      "titre_en": "Sonelgaz International signs three contracts in Côte d'Ivoire in the presence of Mourad Adjal",
+      "resume_en": "A 40 MW mobile plant in San Pedro connected to a 225 kV substation, supply of mobile substations, transformers and HV/MV equipment, and underground cable support.",
+      "titre_ar": "سونلغاز الدولية توقّع ثلاثة عقود في كوت ديفوار بحضور مراد عجال",
+      "resume_ar": "محطة متنقلة بقدرة 40 ميغاواط في سان بيدرو موصولة بمحطة تحويل 225 ك.ف، وتوريد محطات متنقلة ومحولات وتجهيزات للجهد العالي والمتوسط، ومساعدة تقنية للكوابل الأرضية."
+    },
+    {
+      "type": "article",
+      "date": "13.11.2026",
+      "source": "Algérie 360",
+      "titre": "Mégaprojets du Sud : Sonelgaz réalise 1 237 km de lignes et 10 postes pour Baladna, Cevital et BF El Djazair",
+      "resume": "À Adrar, Baladna aura 8 postes : poste mobile 40 MVA en service, transformateur 150 MVA à 87 %, ligne 220 kV à 70 %. Le ministre demande d'accélérer.",
+      "lien": "https://www.algerie360.com/sonelgaz-baladna-cevital-bf-el-djazair-sud/",
+      "titre_en": "Southern megaprojects: Sonelgaz builds 1,237 km of lines and 10 substations for Baladna, Cevital and BF El Djazair",
+      "resume_en": "In Adrar, Baladna gets 8 substations: 40 MVA mobile unit in service, 150 MVA transformer 87% done, 220 kV line 70% done. The minister urges faster progress.",
+      "titre_ar": "المشاريع الكبرى بالجنوب: سونلغاز تنجز 1237 كم من الخطوط و10 محطات تحويل لبلدنا وسيفيتال وBF الجزائر",
+      "resume_ar": "في أدرار، يضم مشروع بلدنا 8 محطات: محطة متنقلة 40 م.ف.أ في الخدمة، ومحول 150 م.ف.أ منجز بنسبة 87%، وخط 220 ك.ف بنسبة 70%. والوزير يطالب بالتسريع."
+    },
+    {
+      "type": "article",
       "date": "10.11.2026",
       "source": "Attaqa",
       "titre": "Interconnexion Nord-Sud 400 kV : 894 km et trois nouveaux postes 400/220 kV inspectés par le ministre",
@@ -101,30 +124,6 @@
       "resume_en": "Zhero's Medlink project plans a ~900 km DC cable fed by at least 5,000 MW of renewables in the Algerian desert; permitting under way in Italy.",
       "titre_ar": "AI-Link: حصيلة التشاور حول الكابل عالي الجهد المستمر بين الجزائر وإيطاليا بقدرة 2000 ميغاواط",
       "resume_ar": "يتضمن مشروع Medlink لشركة Zhero كابلاً بالتيار المستمر بطول نحو 900 كم، يُغذّى بما لا يقل عن 5000 ميغاواط متجددة من الصحراء الجزائرية؛ والترخيص جارٍ في إيطاليا."
-    },
-    {
-      "type": "article",
-      "date": "02.11.2026",
-      "source": "Ennahar",
-      "titre": "Électricité et hydrogène vert : Mourad Adjal reçoit le ministre néerlandais des Affaires étrangères",
-      "resume": "Les deux pays créent un groupe de travail technique pour un mémorandum sur l'hydrogène et la transition énergétique ; électricité et formation aussi au menu.",
-      "lien": "https://www.ennaharonline.com/%D8%B9%D8%AC%D8%A7%D9%84-%D9%8A%D8%A8%D8%AD%D8%AB-%D9%85%D8%B9-%D9%88%D8%B2%D9%8A%D8%B1-%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D9%87%D9%88%D9%84%D9%86%D8%AF%D8%A7-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7/",
-      "titre_en": "Electricity and green hydrogen: Mourad Adjal receives the Dutch Foreign Minister",
-      "resume_en": "The two countries set up a technical working group for a memorandum on hydrogen and the energy transition; electricity and training were also discussed.",
-      "titre_ar": "الكهرباء والهيدروجين الأخضر: مراد عجال يستقبل وزير الخارجية الهولندي",
-      "resume_ar": "اتفق البلدان على إنشاء فريق عمل تقني لإعداد مذكرة تفاهم حول الهيدروجين والانتقال الطاقوي، كما تناولت المحادثات الكهرباء والتكوين."
-    },
-    {
-      "type": "article",
-      "date": "30.09.2026",
-      "source": "Algérie Eco",
-      "titre": "Sonelgaz ER : appel d'offres pour deux fermes éoliennes de 100 MW à Laghouat et Djelfa",
-      "resume": "Le marché inclut le raccordement au réseau de transport ; remise des offres attendue le 25 novembre 2026.",
-      "lien": "https://algerie-eco.com/2026/09/30/algerie-sonelgaz-lance-un-appel-doffres-pour-deux-fermes-eoliennes-de-100-mw-chacune/",
-      "titre_en": "Sonelgaz ER: tender for two 100 MW wind farms in Laghouat and Djelfa",
-      "resume_en": "The contract includes connection to the transmission grid; bids are due on 25 November 2026.",
-      "titre_ar": "سونلغاز للطاقات المتجددة: مناقصة لإنجاز مزرعتين للرياح بقدرة 100 ميغاواط في الأغواط والجلفة",
-      "resume_ar": "تشمل الصفقة الربط بشبكة النقل، ومن المنتظر إيداع العروض يوم 25 نوفمبر 2026."
     }
   ]
 }
