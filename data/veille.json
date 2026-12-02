@@ -1,19 +1,6 @@
 {
-  "miseAJour": "2026-11-30",
+  "miseAJour": "2026-12-02",
   "fiches": [
-    {
-      "type": "salon",
-      "date": "01.12.2026",
-      "dateFin": "03.12.2026",
-      "source": "Destination Algeria",
-      "titre": "SINAA Expo Industries 2026 : le salon international de l'industrie, du 1er au 3 décembre à Alger",
-      "resume": "5e édition au Palais des expositions de la SAFEX, consacrée à la production, aux équipements et aux technologies industrielles, dont l'électrotechnique et l'automatisme.",
-      "lien": "https://destination-algeria.com/evenements/sinaa-2026-salon-international-industrie-alger/",
-      "titre_en": "SINAA Expo Industries 2026: international industry fair, 1–3 December in Algiers",
-      "resume_en": "5th edition at the SAFEX exhibition centre, covering production, equipment and industrial technologies, including electrical engineering and automation.",
-      "titre_ar": "صالون SINAA Expo Industries 2026: الصالون الدولي للصناعة من 1 إلى 3 ديسمبر بالجزائر العاصمة",
-      "resume_ar": "الطبعة الخامسة بقصر المعارض SAFEX، مخصصة للإنتاج والتجهيزات والتقنيات الصناعية، بما فيها الهندسة الكهربائية والأتمتة."
-    },
     {
       "type": "salon",
       "date": "14.12.2026",
@@ -42,6 +29,42 @@
     },
     {
       "type": "article",
+      "date": "01.12.2026",
+      "source": "Algérie Eco",
+      "titre": "Sonelgaz Énergies Renouvelables lance un appel d'offres pour 300 MW de stockage par batteries",
+      "resume": "Trois lots de 100 MW sur les centrales solaires de Foulia (El Oued), Tendla (M'Ghaier) et Leghrous (Biskra) ; appel d'offres national et international, offres jusqu'au 30.12.2026.",
+      "lien": "https://algerie-eco.com/2026/12/01/sonelgaz-lance-un-appel-doffres-pour-le-stockage-de-300-mw-denergie-solaire-par-batteries/",
+      "titre_en": "Sonelgaz Renewable Energies launches a tender for 300 MW of battery energy storage",
+      "resume_en": "Three 100 MW lots at the Foulia (El Oued), Tendla (M'Ghaier) and Leghrous (Biskra) solar plants; national and international tender, bids due 30.12.2026.",
+      "titre_ar": "سونلغاز للطاقات المتجددة تطلق مناقصة لتخزين 300 ميغاواط من الطاقة بالبطاريات",
+      "resume_ar": "ثلاث حصص بقدرة 100 ميغاواط في محطات فوليا (الوادي) وتندلة (المغير) ولغروس (بسكرة)؛ مناقصة وطنية ودولية وآخر أجل للعروض 30.12.2026."
+    },
+    {
+      "type": "article",
+      "date": "01.12.2026",
+      "source": "El Mawkie",
+      "titre": "Mourad Adjal suit la préparation de l'été 2027 et le plan de développement du réseau du Grand Sud",
+      "resume": "Comité sectoriel avec Sonelgaz : avancement du réseau du Grand Sud, des centrales photovoltaïques et des contrats fournisseurs ; le ministre exige le respect des délais.",
+      "lien": "https://elmawkie.dz/%D8%B9%D8%AC%D8%A7%D9%84-%D9%8A%D8%AA%D8%A7%D8%A8%D8%B9-%D8%A7%D9%84%D8%AA%D8%AD%D8%B6%D9%8A%D8%B1%D8%A7%D8%AA-%D9%84%D8%B5%D9%8A%D9%81-2027-%D9%88%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%AA%D8%B7/",
+      "titre_en": "Mourad Adjal reviews summer 2027 preparations and the Grand South grid development plan",
+      "resume_en": "Sector committee with Sonelgaz: progress on the Grand South grid, solar PV plants and supplier contracts; the minister demands that deadlines be met.",
+      "titre_ar": "مراد عجال يتابع التحضيرات لصيف 2027 ومخطط تطوير شبكة الجنوب الكبير",
+      "resume_ar": "لجنة قطاعية بحضور سونلغاز: تقدم شبكة الجنوب الكبير ومحطات الطاقة الشمسية وعقود المورّدين؛ والوزير يشدد على احترام الآجال."
+    },
+    {
+      "type": "article",
+      "date": "01.12.2026",
+      "source": "L'Express DZ",
+      "titre": "Mourad Adjal en visite au Sénégal : un accord intergouvernemental sur l'énergie au programme",
+      "resume": "Visite du 01 au 04.12, dans le sillage du mémorandum Sonelgaz–Senelec ; Sonelgaz International, Sonelgaz Services et SAIEG exposent au salon MSGBC de Dakar.",
+      "lien": "https://www.expressdz.dz/2026/12/01/mourad-adjal-en-visite-de-travail-au-senegal/",
+      "titre_en": "Mourad Adjal visits Senegal: an intergovernmental energy agreement on the agenda",
+      "resume_en": "Visit from 1 to 4 December, following the Sonelgaz–Senelec memorandum; Sonelgaz International, Sonelgaz Services and SAIEG exhibit at MSGBC in Dakar.",
+      "titre_ar": "مراد عجال في زيارة إلى السنغال: اتفاق حكومي في مجال الطاقة على جدول الأعمال",
+      "resume_ar": "زيارة من 1 إلى 4 ديسمبر في إطار مذكرة التفاهم بين سونلغاز وسينيلاك؛ وتشارك سونلغاز الدولية وسونلغاز للخدمات وSAIEG في معرض MSGBC بداكار."
+    },
+    {
+      "type": "article",
       "date": "27.11.2026",
       "source": "Echos Plus",
       "titre": "Sonelgaz expédie d'Alger les turbines de la centrale de 40 MW de San Pedro, en Côte d'Ivoire",
@@ -51,6 +74,18 @@
       "resume_en": "Two 20 MW gas turbines, 100% made in Algeria according to the ministry; connection to the San Pedro 2 225 kV substation, with works estimated at 3 to 4 months.",
       "titre_ar": "سونلغاز تشحن من الجزائر العاصمة توربينات محطة سان بيدرو بقدرة 40 ميغاواط في كوت ديفوار",
       "resume_ar": "توربينان غازيان بقدرة 20 ميغاواط لكل منهما مصنوعان بنسبة 100% في الجزائر حسب الوزارة؛ الربط بمحطة التحويل سان بيدرو 2 (225 ك.ف) وأشغال تُقدَّر بـ3 إلى 4 أشهر."
+    },
+    {
+      "type": "article",
+      "date": "25.11.2026",
+      "source": "Agence Ecofin",
+      "titre": "L'Algérie lance un projet d'usine de batteries lithium LFP de 5 GWh, piloté par Karim Zaghib",
+      "resume": "Projet lancé le 23.11 sous la supervision de Sonelgaz International : batteries pour véhicules électriques et stockage d'énergie, avec une part destinée à l'export.",
+      "lien": "https://www.ecofinagency.com/news/2511-61146-algeria-launches-project-to-build-5-gwh-lithium-battery-plant",
+      "titre_en": "Algeria launches a 5 GWh LFP lithium battery plant project led by Karim Zaghib",
+      "resume_en": "Launched on 23 November under Sonelgaz International's supervision: batteries for electric vehicles and energy storage, with part of the output for export.",
+      "titre_ar": "الجزائر تطلق مشروع مصنع لبطاريات الليثيوم LFP بقدرة 5 جيغاواط ساعي بقيادة كريم زغيب",
+      "resume_ar": "أُطلق المشروع في 23 نوفمبر تحت إشراف سونلغاز الدولية: بطاريات للمركبات الكهربائية وتخزين الطاقة، مع توجيه جزء من الإنتاج للتصدير."
     },
     {
       "type": "article",
@@ -99,30 +134,6 @@
       "resume_en": "Hitachi Energy reports a backlog of about $66bn, Siemens Energy Grid about $57bn and GE Vernova Electrification about $42bn; transformer factories are expanding.",
       "titre_ar": "معدات الشبكات: ارتفاع قياسي في دفاتر طلبيات GE Vernova وSiemens Energy وABB وHitachi Energy",
       "resume_ar": "تبلغ طلبيات Hitachi Energy نحو 66 مليار دولار، وSiemens Energy Grid نحو 57 مليار، وGE Vernova Electrification نحو 42 مليار؛ مع توسيع مصانع المحولات."
-    },
-    {
-      "type": "article",
-      "date": "10.11.2026",
-      "source": "Attaqa",
-      "titre": "Interconnexion Nord-Sud 400 kV : 894 km et trois nouveaux postes 400/220 kV inspectés par le ministre",
-      "resume": "La ligne Hassi R'mel–El Meniaa–Timimoun–Adrar comprend trois nouveaux postes 400/220 kV et l'extension de celui de Hassi R'mel ; SAIEG fournit les pylônes.",
-      "lien": "https://attaqa.net/2026/11/10/%D8%AA%D8%AF%D8%B4%D9%8A%D9%86-%D9%85%D8%AD%D8%B7%D8%A9-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/",
-      "titre_en": "400 kV North–South interconnection: 894 km and three new 400/220 kV substations inspected by the Energy Minister",
-      "resume_en": "The Hassi R'mel–El Meniaa–Timimoun–Adrar line includes three new 400/220 kV substations and an extension of Hassi R'mel; SAIEG supplies the towers.",
-      "titre_ar": "الربط شمال-جنوب 400 ك.ف: 894 كم وثلاث محطات تحويل جديدة 400/220 ك.ف يعاينها وزير الطاقة",
-      "resume_ar": "يربط الخط حاسي الرمل والمنيعة وتيميمون وأدرار، ويشمل ثلاث محطات تحويل جديدة 400/220 ك.ف وتوسعة محطة حاسي الرمل، وتوفر SAIEG الأبراج."
-    },
-    {
-      "type": "article",
-      "date": "07.11.2026",
-      "source": "Ecomnews Med",
-      "titre": "AI-Link : bilan de la concertation sur le câble HVDC Algérie–Italie de 2 000 MW",
-      "resume": "Le projet Medlink de Zhero prévoit un câble à courant continu d'environ 900 km, alimenté par au moins 5 000 MW renouvelables dans le désert algérien ; autorisation en cours en Italie.",
-      "lien": "https://www.ecomnewsmed.com/2026/11/07/algerie-le-projet-medlink-designe-sous-le-nom-dalgeria-italia-link-ai-link-et-porte-par-la-societe-italienne-zhero-fait-lobjet-dune-concertation-publique-en-italie-il-p/",
-      "titre_en": "AI-Link: public consultation review of the 2,000 MW Algeria–Italy HVDC cable",
-      "resume_en": "Zhero's Medlink project plans a ~900 km DC cable fed by at least 5,000 MW of renewables in the Algerian desert; permitting under way in Italy.",
-      "titre_ar": "AI-Link: حصيلة التشاور حول الكابل عالي الجهد المستمر بين الجزائر وإيطاليا بقدرة 2000 ميغاواط",
-      "resume_ar": "يتضمن مشروع Medlink لشركة Zhero كابلاً بالتيار المستمر بطول نحو 900 كم، يُغذّى بما لا يقل عن 5000 ميغاواط متجددة من الصحراء الجزائرية؛ والترخيص جارٍ في إيطاليا."
     }
   ]
 }
