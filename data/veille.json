@@ -1,5 +1,5 @@
 {
-  "miseAJour": "2026-12-02",
+  "miseAJour": "2026-12-07",
   "fiches": [
     {
       "type": "salon",
@@ -29,6 +29,42 @@
     },
     {
       "type": "article",
+      "date": "06.12.2026",
+      "source": "TSA",
+      "titre": "Sonelgaz International : 150 M€ de contrats en Afrique et un objectif de 300 M€ de chiffre d'affaires fin 2027",
+      "resume": "Contrats en Côte d'Ivoire et au Bénin ; Soudan, Togo et Tanzanie intéressés ; pistes en Syrie et en Irak, et une centrale de 1 200 MW à l'étude en Tunisie.",
+      "lien": "https://www.tsa-algerie.com/electricite-lalgerie-decroche-150-millions-deuros-de-contrats-en-afrique-et-vise-le-moyen-orient/",
+      "titre_en": "Sonelgaz International: €150m of contracts in Africa and a €300m revenue target by end-2027",
+      "resume_en": "Contracts in Côte d'Ivoire and Benin; Sudan, Togo and Tanzania interested; leads in Syria and Iraq, and a 1,200 MW plant under study in Tunisia.",
+      "titre_ar": "سونلغاز الدولية: عقود بقيمة 150 مليون يورو في إفريقيا وهدف رقم أعمال بـ300 مليون يورو نهاية 2027",
+      "resume_ar": "عقود في كوت ديفوار والبنين، واهتمام من السودان والتوغو وتنزانيا، وآفاق في سوريا والعراق، ومحطة بقدرة 1200 ميغاواط قيد الدراسة في تونس."
+    },
+    {
+      "type": "article",
+      "date": "04.12.2026",
+      "source": "Algérie Eco",
+      "titre": "Sonelgaz International signe au Bénin un contrat pour une centrale de 40 MW, en présence de Mourad Adjal",
+      "resume": "Contrat commercial signé le 04.12 avec la société d'électricité béninoise, en présence des ministres de l'Énergie des deux pays ; mise en service visée fin du 1er trimestre 2027.",
+      "lien": "https://algerie-eco.com/2026/12/04/sonelgaz-international-signe-un-contrat-pour-realiser-une-centrale-electrique-de-40-mw-au-benin/",
+      "titre_en": "Sonelgaz International signs a contract in Benin for a 40 MW power plant, with Mourad Adjal present",
+      "resume_en": "Commercial contract signed on 4 December with Benin's power utility, in the presence of both energy ministers; commissioning targeted for end of Q1 2027.",
+      "titre_ar": "سونلغاز الدولية توقع في البنين عقداً لإنجاز محطة بقدرة 40 ميغاواط بحضور مراد عجال",
+      "resume_ar": "وُقّع العقد التجاري يوم 4 ديسمبر مع الشركة البينينية للكهرباء بحضور وزيري الطاقة في البلدين، ومن المرتقب تشغيلها نهاية الثلاثي الأول من 2027."
+    },
+    {
+      "type": "article",
+      "date": "03.12.2026",
+      "source": "L'Express DZ",
+      "titre": "Algérie–Sénégal : accord intergouvernemental signé sur l'énergie ; Sonelgaz et Senelec discutent de 100 MW",
+      "resume": "Signé le 02.12 à Dakar par Mourad Adjal et son homologue : production, transport, distribution, maintenance et formation ; centrales d'environ 100 MW en discussion.",
+      "lien": "https://www.expressdz.dz/2026/12/03/algerie-senegal-signature-dun-accord-intergouvernemental-de-cooperation-dans-le-domaine-de-lenergie-et-des-energies-renouvelables/",
+      "titre_en": "Algeria–Senegal: intergovernmental energy agreement signed; Sonelgaz and Senelec discuss 100 MW",
+      "resume_en": "Signed on 2 December in Dakar by Mourad Adjal and his counterpart: generation, transmission, distribution, maintenance and training; about 100 MW of plants under discussion.",
+      "titre_ar": "الجزائر–السنغال: توقيع اتفاق حكومي في مجال الطاقة وسونلغاز وسينيلاك تبحثان 100 ميغاواط",
+      "resume_ar": "وقّعه مراد عجال ونظيره السنغالي يوم 2 ديسمبر بداكار: الإنتاج والنقل والتوزيع والصيانة والتكوين، مع بحث إنجاز محطات بنحو 100 ميغاواط."
+    },
+    {
+      "type": "article",
       "date": "01.12.2026",
       "source": "Algérie Eco",
       "titre": "Sonelgaz Énergies Renouvelables lance un appel d'offres pour 300 MW de stockage par batteries",
@@ -50,18 +86,6 @@
       "resume_en": "Sector committee with Sonelgaz: progress on the Grand South grid, solar PV plants and supplier contracts; the minister demands that deadlines be met.",
       "titre_ar": "مراد عجال يتابع التحضيرات لصيف 2027 ومخطط تطوير شبكة الجنوب الكبير",
       "resume_ar": "لجنة قطاعية بحضور سونلغاز: تقدم شبكة الجنوب الكبير ومحطات الطاقة الشمسية وعقود المورّدين؛ والوزير يشدد على احترام الآجال."
-    },
-    {
-      "type": "article",
-      "date": "01.12.2026",
-      "source": "L'Express DZ",
-      "titre": "Mourad Adjal en visite au Sénégal : un accord intergouvernemental sur l'énergie au programme",
-      "resume": "Visite du 01 au 04.12, dans le sillage du mémorandum Sonelgaz–Senelec ; Sonelgaz International, Sonelgaz Services et SAIEG exposent au salon MSGBC de Dakar.",
-      "lien": "https://www.expressdz.dz/2026/12/01/mourad-adjal-en-visite-de-travail-au-senegal/",
-      "titre_en": "Mourad Adjal visits Senegal: an intergovernmental energy agreement on the agenda",
-      "resume_en": "Visit from 1 to 4 December, following the Sonelgaz–Senelec memorandum; Sonelgaz International, Sonelgaz Services and SAIEG exhibit at MSGBC in Dakar.",
-      "titre_ar": "مراد عجال في زيارة إلى السنغال: اتفاق حكومي في مجال الطاقة على جدول الأعمال",
-      "resume_ar": "زيارة من 1 إلى 4 ديسمبر في إطار مذكرة التفاهم بين سونلغاز وسينيلاك؛ وتشارك سونلغاز الدولية وسونلغاز للخدمات وSAIEG في معرض MSGBC بداكار."
     },
     {
       "type": "article",
@@ -89,15 +113,15 @@
     },
     {
       "type": "article",
-      "date": "24.11.2026",
-      "source": "Algérie Maintenant",
-      "titre": "Sonelgaz mène des projets électriques dans cinq pays africains",
-      "resume": "Centrale en service au Niger, 40 MW en chantier au Tchad, trois contrats en Côte d'Ivoire, et projets de 1 000 et 1 400 MW à l'étude au Mozambique et en Tunisie.",
-      "lien": "https://algeriemaintenant.dz/2026/11/%D8%B3%D9%88%D9%86%D9%84%D8%BA%D8%A7%D8%B2-%D8%AA%D9%85%D8%AF%D9%91-%D8%B4%D8%A8%D9%83%D8%AA%D9%87%D8%A7/",
-      "titre_en": "Sonelgaz runs power projects in five African countries",
-      "resume_en": "A plant in service in Niger, 40 MW under construction in Chad, three contracts in Côte d'Ivoire, and 1,000 MW and 1,400 MW projects under study in Mozambique and Tunisia.",
-      "titre_ar": "سونلغاز تنفذ مشاريع كهربائية في خمس دول إفريقية",
-      "resume_ar": "محطة في الخدمة بالنيجر، و40 ميغاواط قيد الإنجاز بتشاد، وثلاثة عقود في كوت ديفوار، ومشروعان بقدرة 1000 و1400 ميغاواط قيد الدراسة في الموزمبيق وتونس."
+      "date": "23.11.2026",
+      "source": "PR Newswire",
+      "titre": "State Grid rénove l'automatisation du poste 110 kV de Wulian : protections et contrôle-commande remplacés",
+      "resume": "À Changzhou, protections, équipements de mesure-commande et tableaux secondaires sont remplacés, avec essais des verrouillages par travée ; les autres travées suivent.",
+      "lien": "https://www.prnewswire.com/apac/news-releases/state-grid-changzhou-power-supply-company-completes-integrated-automation-renovation-of-the-main-transformer-at-the-110-kv-wulian-substation-302948027.html",
+      "titre_en": "State Grid renovates automation at the 110 kV Wulian substation: protection and control replaced",
+      "resume_en": "In Changzhou, protection relays, measurement-control units and secondary panels are replaced, with bay-by-bay interlocking tests; the remaining bays will follow.",
+      "titre_ar": "الشبكة الوطنية الصينية تجدد أتمتة محطة التحويل وليان 110 ك.ف: استبدال الحماية والتحكم",
+      "resume_ar": "في تشانغتشو، استُبدلت أجهزة الحماية والقياس والتحكم واللوحات الثانوية مع اختبار الأقفال لكل خلية، وتتواصل الأشغال في باقي الخلايا."
     },
     {
       "type": "article",
@@ -122,18 +146,6 @@
       "resume_en": "In Adrar, Baladna gets 8 substations: 40 MVA mobile unit in service, 150 MVA transformer 87% done, 220 kV line 70% done. The minister urges faster progress.",
       "titre_ar": "المشاريع الكبرى بالجنوب: سونلغاز تنجز 1237 كم من الخطوط و10 محطات تحويل لبلدنا وسيفيتال وBF الجزائر",
       "resume_ar": "في أدرار، يضم مشروع بلدنا 8 محطات: محطة متنقلة 40 م.ف.أ في الخدمة، ومحول 150 م.ف.أ منجز بنسبة 87%، وخط 220 ك.ف بنسبة 70%. والوزير يطالب بالتسريع."
-    },
-    {
-      "type": "article",
-      "date": "11.11.2026",
-      "source": "Transformer Magazine",
-      "titre": "Équipements de réseau : les carnets de GE Vernova, Siemens Energy, ABB et Hitachi Energy s'envolent",
-      "resume": "Hitachi Energy affiche environ 66 Md$ de carnet, Siemens Energy Grid environ 57 Md$ et GE Vernova Electrification environ 42 Md$ ; les usines de transformateurs s'agrandissent.",
-      "lien": "https://transformer-magazine.com/news/grid-equipment-backlogs-grow-across-manufacturers/",
-      "titre_en": "Grid equipment: GE Vernova, Siemens Energy, ABB and Hitachi Energy backlogs soar",
-      "resume_en": "Hitachi Energy reports a backlog of about $66bn, Siemens Energy Grid about $57bn and GE Vernova Electrification about $42bn; transformer factories are expanding.",
-      "titre_ar": "معدات الشبكات: ارتفاع قياسي في دفاتر طلبيات GE Vernova وSiemens Energy وABB وHitachi Energy",
-      "resume_ar": "تبلغ طلبيات Hitachi Energy نحو 66 مليار دولار، وSiemens Energy Grid نحو 57 مليار، وGE Vernova Electrification نحو 42 مليار؛ مع توسيع مصانع المحولات."
     }
   ]
 }
